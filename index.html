@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>Senyawa karbon XII</title>
+<meta name="claude:search" content="Bahan ajar interaktif Kimia Kelas XII tentang senyawa karbon. Untuk latihan mandiri: modul 3.1 sampai 3.6 (hidrokarbon, gugus fungsi, polimer, makromolekul pangan) dan latihan penutup.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* layout: kolom tunggal, menu modul di atas, satu modul tampil */
+:root{--bg:#f3f6f5;--card:#fff;--fg:#17232b;--mute:#52636d;--line:#cfdad8;--acc:#0b6e69;--on:#fff;--soft:#dff0ed;--ok:#1d7a3a;--okbg:#e3f4e7;--no:#a8341f;--nobg:#fbe8e4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101719;--card:#182225;--fg:#e8f0ef;--mute:#a1b4b6;--line:#2e3e42;--acc:#4fc3b8;--on:#06201e;--soft:#173533;--ok:#7fd694;--okbg:#153520;--no:#ff9c89;--nobg:#3d1d18;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101719;--card:#182225;--fg:#e8f0ef;--mute:#a1b4b6;--line:#2e3e42;--acc:#4fc3b8;--on:#06201e;--soft:#173533;--ok:#7fd694;--okbg:#153520;--no:#ff9c89;--nobg:#3d1d18;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:760px;margin:auto;padding-block:20px 48px}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.25;text-wrap:balance;margin:0 0 8px}
+h1{font-size:28px}h2{font-size:21px;margin-top:32px}h3{font-size:17px}
+p{margin:0 0 10px}.mute{color:var(--mute);font-size:14px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 20px}
+button{font:inherit;font-size:15px;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:7px 12px;cursor:pointer;text-align:left}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button.on{background:var(--acc);color:var(--on);border-color:var(--acc)}
+button.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+button.no{background:var(--nobg);border-color:var(--no);color:var(--no)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin:10px 0;min-width:0}
+.tag{background:var(--soft);padding:12px 14px;border-radius:8px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+pre{font:500 15px/1.35 "JetBrains Mono",monospace;overflow-x:auto;margin:8px 0;padding:4px 0}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+textarea,input[type=text]{width:100%;box-sizing:border-box;font:inherit;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:8px}
+input[type=range]{width:100%;accent-color:var(--acc)}
+svg{max-width:100%;height:auto;display:block;margin:auto}svg text{fill:var(--fg);font:600 14px "JetBrains Mono",monospace}
+svg .b{stroke:var(--mute);stroke-width:2}svg circle{fill:var(--card);stroke:var(--line);stroke-width:2;cursor:pointer}
+svg g.sel circle{stroke:var(--acc);stroke-width:4}svg g.ok circle{fill:var(--okbg);stroke:var(--ok)}
+.fb{margin-top:6px;font-size:14px}
+select{font:inherit;max-width:100%;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:6px}summary{cursor:pointer}
+</style>
+<div class="wrap">
+<p class="mute">Kimia XII · Fase F · SMAN 1 Tanjung · Penyusun: Kiky Astyana, S.Pd</p>
+<h1>Senyawa karbon dan makromolekul</h1>
+<nav id="nav"></nav>
+
+<section id="beranda">
+<p class="tag">Perhatikan sekelilingmu: gas elpiji, botol plastik, parfum, nasi, dan telur. Semuanya tersusun dari senyawa karbon. Mengapa satu unsur bisa membentuk benda yang begitu beragam?</p>
+<h2>Peta belajar</h2>
+<div id="peta"></div>
+<h2>Cara memakai</h2>
+<p>Buka satu modul, lalu kerjakan berurutan: <b>Memahami</b>, <b>Mengaplikasi</b>, <b>Merefleksi</b>, dan <b>Cek pemahaman</b>. Ini latihan mandiri: tidak ada yang perlu dikumpulkan. Belajarlah sesuai kecepatanmu dan ulangi bagian yang belum kamu pahami.</p>
+</section>
+
+<section id="m31" hidden>
+<h2>3.1 Kekhasan karbon, tata nama, dan isomer</h2>
+<div class="tag"><b>Tujuan:</b> menjelaskan kekhasan atom karbon, memberi nama IUPAC, dan menentukan isomer alkana, alkena, dan alkuna.<br><b>Pemantik:</b> elpiji mengandung butana. Ada dua senyawa berbeda dengan rumus C<sub>4</sub>H<sub>10</sub>. Bagaimana bisa?</div>
+
+<h2>Memahami</h2>
+<div class="box"><h3>Mengapa karbon istimewa?</h3>
+<p>Karbon (nomor atom 6) memiliki <b>4 elektron valensi</b>, sehingga dapat membentuk 4 ikatan kovalen. Atom C juga dapat saling berikatan membentuk rantai panjang (<b>katenasi</b>), bercabang, atau melingkar, dengan ikatan tunggal, rangkap dua, atau rangkap tiga.</p></div>
+
+<div class="box"><h3>Atom C primer sampai kuartener</h3>
+<p>Jenisnya ditentukan oleh <b>jumlah atom C lain yang terikat langsung</b>: 1 primer, 2 sekunder, 3 tersier, 4 kuartener.</p>
+<p>Pilih satu jenis, lalu ketuk semua atom C yang sesuai pada 2,2,4-trimetilpentana.</p>
+<div class="row" id="jenis"></div><div id="mol"></div><p class="fb" id="molfb">Pilih jenis atom C dahulu.</p></div>
+
+<div class="box"><h3>Deret homolog</h3>
+<p>Anggota satu deret berselisih CH<sub>2</sub>. Geser untuk melihat polanya.</p>
+<div class="row" id="deret"></div><label class="mute" for="n">Jumlah atom C: <b id="nv"></b></label><input type="range" id="n" min="2" max="10" value="4"><pre id="hom"></pre></div>
+
+<div class="box"><h3>Aturan tata nama IUPAC</h3>
+<ol><li>Tentukan rantai induk, yaitu rantai terpanjang. Pada alkena dan alkuna, rantai induk harus memuat ikatan rangkap.</li>
+<li>Beri nomor dari ujung terdekat dengan ikatan rangkap. Pada alkana, dari ujung terdekat dengan cabang.</li>
+<li>Sebut cabang (metil, etil, propil) dengan nomornya, urut abjad. Cabang sama diberi awalan di, tri, tetra.</li>
+<li>Akhiri dengan nama induk: <b>-ana</b>, <b>-ena</b>, atau <b>-una</b>.</li></ol>
+<pre>CH₃-CH-CH₂-CH₃
+    |
+    CH₃
+2-metilbutana
+
+CH₂=CH-CH-CH₃
+       |
+       CH₃
+3-metil-1-butena
+
+CH≡C-CH₂-CH₃
+1-butuna</pre>
+<p class="mute">Penulisan terbaru IUPAC, misalnya but-1-ena, memiliki arti yang sama dengan 1-butena.</p></div>
+
+<div class="box"><h3>Isomer</h3>
+<p>Isomer adalah senyawa dengan rumus molekul sama tetapi susunan atom berbeda.</p>
+<ul><li><b>Rangka (rantai):</b> butana dan 2-metilpropana.</li><li><b>Posisi:</b> 1-butena dan 2-butena.</li><li><b>Geometri:</b> cis dan trans pada ikatan rangkap dua, jika masing-masing C rangkap mengikat dua gugus yang berbeda.</li></ul>
+<div class="row"><button id="cis" class="on">cis-2-butena</button><button id="trans">trans-2-butena</button></div><pre id="geo"></pre><p class="fb" id="geofb"></p></div>
+
+<h2>Mengaplikasi</h2>
+<div class="box"><h3>Tantangan 1: beri nama</h3><div id="nama"></div></div>
+<div class="box"><h3>Tantangan 2: berburu isomer C<sub>6</sub>H<sub>14</sub></h3>
+<p>Pilih semua nama IUPAC yang <b>benar</b> untuk isomer C<sub>6</sub>H<sub>14</sub>. Ada nama jebakan.</p>
+<div class="row" id="iso"></div><button id="cekiso">Periksa pilihan</button><p class="fb" id="isofb"></p></div>
+<div class="box"><h3>Tantangan 3: temukan isomernya</h3>
+<p>Gambar semua isomer alkena C₄H₈ di bukumu. Kalau mau, susun juga modelnya dengan molimod atau plastisin dan tusuk gigi. Setelah selesai, cocokkan.</p>
+<details><summary>Lihat jawaban</summary><p>Ada 4 isomer:</p><ul><li>1-butena: CH₂=CH-CH₂-CH₃</li><li>cis-2-butena: CH₃-CH=CH-CH₃, kedua CH₃ sepihak</li><li>trans-2-butena: CH₃-CH=CH-CH₃, kedua CH₃ berseberangan</li><li>2-metilpropena: CH₂=C(CH₃)-CH₃</li></ul></details></div>
+
+<h2>Merefleksi</h2>
+<div class="box">
+<p class="mute">Catatan ini hanya untukmu dan tidak dikirim ke siapa pun. Biasanya tersimpan di perangkat ini.</p>
+<p>Buat peta konsep dengan kata-kata: karbon, ikatan, alkana, alkena, alkuna, tata nama, isomer.</p>
+<textarea id="t_peta" rows="3" aria-label="Peta konsep" placeholder="Contoh: karbon → membentuk 4 → ikatan → ..."></textarea>
+<p>Bagian mana yang paling sulit, dan apa yang akan kamu lakukan?</p>
+<textarea id="t_sulit" rows="3" aria-label="Refleksi kesulitan"></textarea>
+<p>Di mana kamu menjumpai hidrokarbon hari ini?</p>
+<textarea id="t_jumpa" rows="2" aria-label="Hidrokarbon di sekitar"></textarea></div>
+
+<h2>Cek pemahaman</h2>
+<p class="mute">Sembilan soal dalam tiga tingkat. Jawaban pertama yang dihitung. Ini latihan, bukan nilai rapor.</p>
+<div id="kuis"></div>
+<p class="tag" id="skor" style="margin-top:12px">Belum ada soal dijawab.</p>
+<button id="ulang">Ulangi soal</button>
+</section>
+</div>
+<script>
+const $=id=>document.getElementById(id),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.innerHTML=x;if(c)e.className=c;return e};
+const mods=[["beranda","Beranda"],["m31","3.1","Atom karbon, tata nama, isomer",5],["m32","3.2","Sifat, reaksi, minyak bumi",3],["m33","3.3","Gugus fungsi dan tata nama",10],["m34","3.4","Isomer fungsi, identifikasi, keamanan",10],["m35","3.5","Polimer dan limbah plastik",5],["m36","3.6","Karbohidrat, protein, lipid",10],["penutup","Penutup","Latihan campuran TP 3",2]];
+mods.forEach(([id,l,j,jp])=>{const b=el("button",l);b.dataset.id=id;b.onclick=()=>show(id);$("nav").append(b);
+if(j){const c=el("button",`<b>${l}</b> ${j}<br><span class="mute">${jp} JP · siap dipelajari</span>`);c.style.cssText="display:block;width:100%;margin:6px 0";c.onclick=()=>show(id);$("peta").append(c)}});
+function show(id){const m=mods.find(x=>x[0]==id)||mods[0];document.querySelectorAll("section").forEach(x=>x.hidden=x.id!=m[0]);
+[...$("nav").children].forEach(b=>b.classList.toggle("on",b.dataset.id==m[0]));if(location.hash!="#"+m[0])history.replaceState(null,"","#"+m[0])}
+addEventListener("hashchange",()=>show(location.hash.slice(1)));
+/* atom C: [x,y,label,derajat] */
+const C=[[50,120,"CH₃",1],[140,120,"C",4],[230,120,"CH₂",2],[320,120,"CH",3],[410,120,"CH₃",1],[140,40,"CH₃",1],[140,200,"CH₃",1],[320,40,"CH₃",1]];
+const B=[[0,1],[1,2],[2,3],[3,4],[1,5],[1,6],[3,7]];const NS="http://www.w3.org/2000/svg";
+const S=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const svg=S("svg",{viewBox:"0 0 460 240",width:460});B.forEach(([a,b])=>svg.append(S("line",{x1:C[a][0],y1:C[a][1],x2:C[b][0],y2:C[b][1],class:"b"})));
+let pilih=0,found=new Set();const names=["","primer","sekunder","tersier","kuartener"];
+const gs=C.map(([x,y,l,d],i)=>{const g=S("g",{tabindex:0,role:"button","aria-label":"Atom "+l});g.append(S("circle",{cx:x,cy:y,r:25}));const t=S("text",{x,y:y+5,"text-anchor":"middle","pointer-events":"none"});t.textContent=l;g.append(t);svg.append(g);
+g.onclick=()=>{if(!pilih)return;if(d==pilih){found.add(i);g.classList.add("ok");const tot=C.filter(c=>c[3]==pilih).length;$("molfb").textContent=found.size==tot?`Lengkap: ada ${tot} atom C ${names[pilih]}.`:`Benar. Ditemukan ${found.size} dari ${tot}.`}else $("molfb").textContent=`Belum tepat. Atom itu mengikat ${d} atom C lain.`};
+g.onkeydown=e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();g.onclick()}};return g});$("mol").append(svg);
+[1,2,3,4].forEach(d=>{const b=el("button",names[d]);b.onclick=()=>{pilih=d;found.clear();gs.forEach(g=>g.classList.remove("ok"));[...$("jenis").children].forEach(x=>x.classList.toggle("on",x==b));$("molfb").textContent=`Ketuk semua atom C ${names[d]}.`};$("jenis").append(b)});
+
+const P=["","met","et","prop","but","pent","heks","hept","okt","non","dek"];let jd=0;
+const D=[["Alkana","ana",n=>2*n+2,"CₙH₂ₙ₊₂"],["Alkena","ena",n=>2*n,"CₙH₂ₙ"],["Alkuna","una",n=>2*n-2,"CₙH₂ₙ₋₂"]];
+const sb=v=>String(v).replace(/\d/g,d=>"₀₁₂₃₄₅₆₇₈₉"[d]);
+function hom(){const n=+$("n").value,[nm,s,h,r]=D[jd];$("nv").textContent=n;
+let st;const tail=k=>k?"-CH₂".repeat(k-1)+"-CH₃":"";
+if(jd==0)st="CH₃"+"-CH₂".repeat(n-2)+"-CH₃";else if(jd==1)st="CH₂="+(n==2?"CH₂":"CH"+tail(n-2));else st="CH≡"+(n==2?"CH":"C"+tail(n-2));
+const pos=jd&&n>3?"1-":"";$("hom").textContent=`${nm}, rumus umum ${r}\n${pos}${P[n]}${s}   C${sb(n)}H${sb(h(n))}\n${st}`}
+D.forEach((d,i)=>{const b=el("button",d[0],i?"":"on");b.onclick=()=>{jd=i;[...$("deret").children].forEach(x=>x.classList.toggle("on",x==b));hom()};$("deret").append(b)});$("n").oninput=hom;hom();
+
+function geo(c){$("cis").classList.toggle("on",c);$("trans").classList.toggle("on",!c);
+$("geo").textContent=c?"H₃C       CH₃\n   \\     /\n    C = C\n   /     \\\n  H       H":"H₃C       H\n   \\     /\n    C = C\n   /     \\\n  H       CH₃";
+$("geofb").textContent=c?"cis: gugus CH₃ berada di sisi yang sama.":"trans: gugus CH₃ berada di sisi berseberangan."}
+$("cis").onclick=()=>geo(true);$("trans").onclick=()=>geo(false);geo(true);
+
+/* soal: [teks, struktur, pilihan (benar pertama), alasan] */
+function soal(box,[q,s,o,why],done){const w=el("div");w.style.margin="12px 0";w.append(el("p",q));if(s){const p=el("pre");p.textContent=s;w.append(p)}
+const r=el("div",null,"row"),f=el("p",null,"fb");f.setAttribute("aria-live","polite");let first=true;
+o.map((t,i)=>[t,i==0]).sort((a,b)=>a[0].localeCompare(b[0])).forEach(([t,ok])=>{const b=el("button",t);b.onclick=()=>{[...r.children].forEach(x=>x.classList.remove("ok","no"));b.classList.add(ok?"ok":"no");f.textContent=ok?"Benar. "+why:"Belum tepat. Periksa lagi aturannya, lalu coba lagi.";if(first){first=false;done&&done(ok)}};r.append(b)});
+w.append(r,f);box.append(w)}
+[["Beri nama senyawa ini.","CH₃-CH₂-CH-CH₂-CH₃\n        |\n        CH₃",["3-metilpentana","2-etilbutana","3-etilbutana"],"Rantai terpanjang 5 atom C, cabang metil di C nomor 3."],
+["Beri nama senyawa ini.","CH₃-C=CH-CH₃\n    |\n    CH₃",["2-metil-2-butena","3-metil-2-butena","2-metil-3-butena"],"Ikatan rangkap di C2, penomoran dipilih agar cabang bernomor terkecil."],
+["Beri nama senyawa ini.","CH≡C-CH-CH₃\n      |\n      CH₃",["3-metil-1-butuna","2-metil-3-butuna","2-metil-1-butuna"],"Nomor dimulai dari ujung terdekat ikatan rangkap tiga."]].forEach(x=>soal($("nama"),x));
+
+const iso=[["heksana",1],["2-metilpentana",1],["3-metilpentana",1],["4-metilpentana",0],["2,2-dimetilbutana",1],["2,3-dimetilbutana",1],["2-etilbutana",0],["3,3-dimetilbutana",0]];
+iso.forEach(([n,ok])=>{const b=el("button",n);b.dataset.ok=ok;b.setAttribute("aria-pressed","false");b.onclick=()=>{b.classList.remove("ok","no");b.setAttribute("aria-pressed",b.classList.toggle("on"))};$("iso").append(b)});
+$("cekiso").onclick=()=>{let benar=0,salah=0;[...$("iso").children].forEach(b=>{const p=b.getAttribute("aria-pressed")=="true";b.classList.remove("ok","no","on");if(p){const ok=b.dataset.ok=="1";b.classList.add(ok?"ok":"no");ok?benar++:salah++}});
+$("isofb").textContent=benar==5&&!salah?"Tepat, C₆H₁₄ memiliki 5 isomer rangka.":`${benar} dari 5 isomer ditemukan, ${salah} pilihan keliru. Periksa rantai terpanjang dan arah penomorannya.`};
+
+const Q=[["Cukup",[
+["Dalam 2-metilbutana, banyaknya atom C tersier adalah …","",["1","0","2","3"],"Hanya C nomor 2 yang mengikat 3 atom C."],
+["Nama CH₃-CH₂-CH₂-CH₂-CH₃ adalah …","",["pentana","butana","pentena","pentuna"],"Lima atom C berikatan tunggal."],
+["Rumus molekul alkena dengan 5 atom C adalah …","",["C₅H₁₀","C₅H₁₂","C₅H₈","C₅H₅"],"Alkena memiliki rumus umum CₙH₂ₙ."]]],
+["Baik",[
+["Karbon dapat membentuk sangat banyak senyawa terutama karena …","",["memiliki 4 elektron valensi dan mampu berkatenasi","mudah melepas 4 elektron membentuk ion","hanya dapat membentuk ikatan tunggal","memiliki konfigurasi elektron yang stabil"],"Empat ikatan kovalen dan katenasi memungkinkan banyak susunan."],
+["Nama IUPAC yang tepat untuk struktur ini adalah …","CH₃-CH-CH₂-CH-CH₃\n    |       |\n    CH₃     C₂H₅",["2,4-dimetilheksana","2-etil-4-metilpentana","3,5-dimetilheksana","4-etil-2-metilpentana"],"Rantai terpanjang melewati gugus etil, jumlahnya 6 atom C."],
+["Pasangan yang merupakan isomer posisi adalah …","",["1-pentena dan 2-pentena","butana dan 2-metilpropana","etena dan etuna","propana dan propena"],"Rumus molekul sama, letak ikatan rangkap berbeda."]]],
+["Amat Baik",[
+["Senyawa yang memiliki isomer geometri cis-trans adalah …","",["2-pentena","1-butena","2-metil-2-butena","propena"],"Kedua atom C rangkapnya masing-masing mengikat dua gugus berbeda."],
+["Banyaknya isomer alkena C₄H₈, termasuk isomer geometri, adalah …","",["4","2","3","5"],"1-butena, cis-2-butena, trans-2-butena, dan 2-metilpropena."],
+["Seorang siswa menamai suatu senyawa 3-etil-4-metilpentana. Perbaikan yang tepat adalah …","",["3-etil-2-metilpentana","2,3-dietilbutana","3-isopropilbutana","nama tersebut sudah tepat"],"Penomoran harus memberi cabang nomor sekecil mungkin: 2,3 bukan 3,4."]]]];
+function kuis(){const k=$("kuis");k.innerHTML="";const sk=[0,0,0],jw=[0,0,0];Q.forEach(([lv,list],i)=>{const box=el("div",`<h3>Tingkat ${lv}</h3>`,"box");list.forEach(s=>soal(box,s,ok=>{jw[i]++;if(ok)sk[i]++;const d=jw.reduce((a,b)=>a+b);$("skor").textContent=`Dijawab ${d}/9. Benar pada percobaan pertama: Cukup ${sk[0]}/3, Baik ${sk[1]}/3, Amat Baik ${sk[2]}/3.`+(d==9?(sk[1]<2?" Pelajari lagi bagian tata nama dan isomer.":" Bagus, lanjutkan ke tantangan berikutnya."):"")}));k.append(box)});$("skor").textContent="Belum ada soal dijawab."}
+kuis();$("ulang").onclick=kuis;
+
+["t_peta","t_sulit","t_jumpa"].forEach(id=>{try{$(id).value=localStorage.getItem(id)||""}catch(e){}$(id).oninput=()=>{try{localStorage.setItem(id,$(id).value)}catch(e){}}});
+const tbl=(h,rows)=>`<div class="scroll"><table><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("")}</table></div>`;
+const box=(h,b)=>`<div class="box"><h3>${h}</h3>${b}</div>`;
+function pilihan(id,items){const h=$(id);const out=el("p",null,"tag");out.setAttribute("aria-live","polite");const r=el("div",null,"row");
+items.forEach(([n,t],i)=>{const b=el("button",n);b.onclick=()=>{[...r.children].forEach(x=>x.classList.toggle("on",x==b));out.innerHTML=t};r.append(b);if(!i)b.click()});h.append(r,out)}
+function latihan(id,list){list.forEach(s=>soal($(id),s))}
+
+const M=[
+{id:"m32",judul:"3.2 Sifat, reaksi, dan minyak bumi",
+tujuan:"menjelaskan sifat dan reaksi hidrokarbon, pengolahan minyak bumi, serta dampak pembakaran bahan bakar.",
+pemantik:"mengapa elpiji berwujud gas di kompor, sedangkan solar cair dan aspal padat, padahal ketiganya berasal dari minyak bumi?",
+paham:box("Sifat fisik",`<ul><li>Hidrokarbon bersifat nonpolar, tidak larut dalam air.</li><li>Makin panjang rantai C, makin tinggi titik didihnya.</li><li>Untuk jumlah C sama, makin banyak cabang, makin rendah titik didihnya.</li></ul>`)
++box("Reaksi penting",tbl(["Reaksi","Contoh"],[["Substitusi alkana (sinar UV)","CH4 + Cl2 → CH3Cl + HCl"],["Adisi alkena","CH2=CH2 + Br2 → CH2Br-CH2Br"],["Adisi alkuna (H2 berlebih)","CH≡CH + 2H2 → CH3-CH3"],["Pembakaran sempurna","C3H8 + 5O2 → 3CO2 + 4H2O"],["Perengkahan (cracking)","C10H22 → C8H18 + C2H4"]])+`<p class="mute">Air brom yang cokelat jingga menjadi tak berwarna oleh alkena dan alkuna. Alkana tidak mengubahnya dengan cepat tanpa cahaya.</p>`)
++box("Menara distilasi bertingkat",`<p>Minyak mentah dipanaskan, lalu dipisahkan menurut titik didih. Ketuk fraksi, dari puncak menara ke dasar.</p><div id="distil"></div>`)
++box("Dampak pembakaran",tbl(["Zat","Sumber","Dampak"],[["CO2","pembakaran sempurna","pemanasan global"],["CO","pembakaran tidak sempurna","mengikat hemoglobin, berbahaya"],["Jelaga (C)","pembakaran tidak sempurna","gangguan pernapasan"],["NOx","suhu tinggi di mesin","hujan asam, asap kabut"],["SO2","belerang dalam bahan bakar","hujan asam"]])),
+aplikasi:box("Tantangan: detektif bahan bakar",`<div id="a32"></div>`),
+refl:["Hitung kegiatanmu sehari yang memakai bahan bakar. Mana yang bisa kamu kurangi?","Bagian mana yang masih membingungkan?"],
+q:[[["Fraksi minyak bumi yang dipakai sebagai elpiji terutama mengandung …","",["C3 dan C4","C8 dan C10","C15 dan C17","C20 ke atas"],"Elpiji berisi propana dan butana."],["Gas beracun hasil pembakaran tidak sempurna adalah …","",["CO","O2","N2","H2O"],"CO mengikat hemoglobin."],["Reaksi khas alkena adalah …","",["adisi","substitusi","netralisasi","esterifikasi"],"Ikatan rangkapnya terbuka saat diadisi."]],
+[["Titik didih paling tinggi dimiliki oleh …","",["n-pentana","2-metilbutana","2,2-dimetilpropana","propana"],"Lima atom C tanpa cabang."],["Pemisahan minyak bumi dengan distilasi bertingkat didasarkan pada perbedaan …","",["titik didih","massa jenis logam","daya hantar listrik","warna"],"Tiap fraksi mengembun pada rentang suhu berbeda."],["Koefisien O2 pada pembakaran sempurna 1 mol C3H8 adalah …","",["5","3","4","7"],"C3H8 + 5O2 → 3CO2 + 4H2O."]],
+[["Senyawa X (C4H8) menghilangkan warna air brom. Hasil adisi Br2 pada 2-butena adalah …","",["2,3-dibromobutana","1,2-dibromobutana","1,4-dibromobutana","2-bromobutana"],"Br masuk pada kedua atom C yang berikatan rangkap."],["Bensin A beroktan 90 dan bensin B beroktan 98. Untuk mesin yang pabriknya mensyaratkan minimal 98, pilihan tepat adalah …","",["B, karena lebih tahan terhadap ketukan","A, karena oktan rendah selalu lebih irit","A, karena tidak menghasilkan CO2","keduanya sama saja"],"Angka oktan menunjukkan ketahanan terhadap ketukan. Ikuti syarat mesin."],["Data uji emisi: kendaraan P menghasilkan CO jauh lebih tinggi daripada Q. Simpulan yang paling didukung data adalah …","",["pembakaran pada P kurang sempurna","P memakai listrik","Q tidak menghasilkan CO2","P pasti lebih hemat"],"CO tinggi menandakan oksigen kurang atau pembakaran tidak sempurna."]]],
+init(){pilihan("distil",[["Gas","C1–C4, di bawah sekitar 40 °C. Elpiji dan bahan baku industri."],["Bensin","Sekitar C5–C10, 40–180 °C. Bahan bakar motor dan mobil."],["Kerosin","Sekitar C11–C14, 180–250 °C. Minyak tanah dan avtur."],["Solar","Sekitar C15–C18, 250–350 °C. Mesin diesel."],["Pelumas","Sekitar C19 ke atas, di atas 350 °C. Oli dan lilin."],["Aspal","Residu di dasar menara, rantai sangat panjang. Pengeras jalan."]]);menara();
+latihan("a32",[["Cairan A menghilangkan warna air brom, cairan B tidak. Manakah yang mungkin heksena?","",["A","B","keduanya","tidak keduanya"],"Heksena punya ikatan rangkap sehingga mengadisi brom."],["Kompor berapi kuning dan menghitamkan panci. Tindakan yang tepat adalah …","",["bersihkan pembakar dan perbaiki pasokan udara","tutup semua ventilasi dapur","biarkan karena apinya lebih panas","tambah sumber api lain di dekatnya"],"Api kuning dan jelaga menandakan pembakaran tidak sempurna."]])}},
+
+{id:"m33",judul:"3.3 Gugus fungsi dan tata nama",
+tujuan:"mengidentifikasi gugus fungsi serta menerapkan tata nama turunan alkana.",
+pemantik:"lihat label antiseptik, penghapus cat kuku, dan cuka di rumah. Zat apa yang membuat sifatnya berbeda?",
+paham:box("Tujuh golongan",tbl(["Golongan","Gugus","Akhiran atau awalan","Contoh"],[["Alkohol","-OH","-ol","CH3CH2OH etanol"],["Eter","-O-","alkoksi alkana","CH3OCH3 metoksimetana"],["Aldehida","-CHO","-al","CH3CHO etanal"],["Keton","-CO-","-on","CH3COCH3 propanon"],["Asam karboksilat","-COOH","asam -oat","CH3COOH asam etanoat"],["Ester","-COO-","alkil -oat","CH3COOCH3 metil etanoat"],["Haloalkana","-X","halo-","CH3CH2Cl kloroetana"]]))
++box("Langkah memberi nama",`<ol><li>Kenali gugus fungsinya.</li><li>Pilih rantai terpanjang yang memuat gugus itu. Pada eter, rantai pendek menjadi gugus alkoksi.</li><li>Beri nomor agar gugus fungsi bernomor terkecil. Atom C pada -CHO dan -COOH selalu nomor 1.</li><li>Sebut cabang, lalu nama induk.</li></ol><h3 style="margin-top:16px">Contoh setiap golongan dan isomernya</h3><p>Bandingkan dua struktur di tiap kotak: rumus molekulnya sama, susunannya berbeda.</p><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Alkohol: 2-metil-1-propanol</b><br>Rumus molekul: <b>C4H10O</b></p><pre>CH3-CH-CH2-OH
+    |
+    CH3</pre><p class="mute">Rantai induk propana, -OH di nomor 1, metil di nomor 2.</p><p style="margin:0">Isomernya: <b>2-metoksipropana</b> (isomer fungsi, golongan eter)</p><pre>CH3-O-CH-CH3
+      |
+      CH3</pre></div><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Eter: 2-metoksipropana</b><br>Rumus molekul: <b>C4H10O</b></p><pre>CH3-O-CH-CH3
+      |
+      CH3</pre><p class="mute">Rantai pendek CH3O- menjadi metoksi, menempel di nomor 2 propana.</p><p style="margin:0">Isomernya: <b>etoksietana</b> (isomer posisi dan rantai sesama eter)</p><pre>CH3-CH2-O-CH2-CH3</pre></div><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Aldehida: 2-metilpropanal</b><br>Rumus molekul: <b>C4H8O</b></p><pre>CH3-CH-CHO
+    |
+    CH3</pre><p class="mute">C pada -CHO selalu nomor 1, jadi metil di nomor 2.</p><p style="margin:0">Isomernya: <b>butanon</b> (isomer fungsi, golongan keton)</p><pre>CH3-CO-CH2-CH3</pre></div><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Keton: 3-metil-2-butanon</b><br>Rumus molekul: <b>C5H10O</b></p><pre>CH3-CO-CH-CH3
+       |
+       CH3</pre><p class="mute">Gugus -CO- diberi nomor terkecil (2), metil di nomor 3.</p><p style="margin:0">Isomernya: <b>pentanal</b> (isomer fungsi, golongan aldehida)</p><pre>CH3-CH2-CH2-CH2-CHO</pre></div><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Asam karboksilat: asam 3-metilbutanoat</b><br>Rumus molekul: <b>C5H10O2</b></p><pre>CH3-CH-CH2-COOH
+    |
+    CH3</pre><p class="mute">C pada -COOH nomor 1, metil di nomor 3.</p><p style="margin:0">Isomernya: <b>etil propanoat</b> (isomer fungsi, golongan ester)</p><pre>CH3-CH2-COO-CH2-CH3</pre></div><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Ester: metil propanoat</b><br>Rumus molekul: <b>C4H8O2</b></p><pre>CH3-CH2-COO-CH3</pre><p class="mute">Gugus pada O disebut dulu (metil), lalu bagian asam (propanoat).</p><p style="margin:0">Isomernya: <b>asam 2-metilpropanoat</b> (isomer fungsi, golongan asam karboksilat)</p><pre>CH3-CH-COOH
+    |
+    CH3</pre></div><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Haloalkana: 2-bromo-3-metilbutana</b><br>Rumus molekul: <b>C5H11Br</b></p><pre>CH3-CH-CH-CH3
+    |  |
+    Br CH3</pre><p class="mute">Dari kedua ujung nomornya 2 dan 3, jadi bromo (abjad lebih dulu) mendapat nomor 2.</p><p style="margin:0">Isomernya: <b>1-bromopentana</b> (isomer rantai dan posisi sesama haloalkana)</p><pre>CH2-CH2-CH2-CH2-CH3
+|
+Br</pre></div>`)
++box("Di rumah kita",`<div id="rumah"></div>`),
+aplikasi:box("Permainan kartu gugus fungsi",`<p>Tentukan golongan senyawa pada kartu.</p><pre id="kartu" style="font-size:20px"></pre><div class="row" id="gol"></div><p class="fb" id="kfb"></p><button id="lanjut">Kartu berikutnya</button>`)+box("Tantangan: beri nama",`<div id="a33"></div>`),
+refl:["Golongan mana yang paling sering tertukar olehmu? Tulis cara membedakannya.","Zat apa di rumahmu yang sekarang kamu kenali gugus fungsinya?"],
+q:[[["Gugus fungsi alkohol adalah …","",["-OH","-CHO","-COOH","-O-"],"Alkohol memiliki gugus hidroksil."],["CH3COCH3 termasuk golongan …","",["keton","aldehida","eter","ester"],"Gugus karbonil berada di antara dua atom C."],["Akhiran nama aldehida adalah …","",["-al","-ol","-on","-ana"],"Contohnya etanal."]],
+[["Nama CH3CH2CH2COOH adalah …","",["asam butanoat","butanal","asam propanoat","metil propanoat"],"Empat atom C termasuk C pada gugus -COOH."],["Nama CH3COOC2H5 adalah …","",["etil etanoat","metil propanoat","etil metanoat","etoksietana"],"Bagian asil dari etanoat, gugus alkil etil."],["Nama CH3-O-CH2CH3 adalah …","",["metoksietana","etoksipropana","propanol","propanon"],"Rantai pendek menjadi gugus metoksi."]],
+[["Senyawa HOCH2-CH2-COOH memiliki gugus …","",["hidroksil dan karboksil","aldehida dan eter","keton dan ester","dua gugus ester"],"Ada -OH di satu ujung dan -COOH di ujung lain."],["Struktur 3-metilbutanal adalah …","",["(CH3)2CHCH2CHO","CH3CH2CH(CH3)CHO","(CH3)2CHCOCH3","(CH3)2CHCH2CH2OH"],"C pada CHO nomor 1, cabang metil di nomor 3."],["Nama IUPAC yang tepat untuk CH3CHClCH3 adalah …","",["2-kloropropana","1-kloropropana","2-kloropropena","3-kloropropana"],"Cl berada pada atom C tengah."]]],
+init(){pilihan("rumah",[["Antiseptik","Umumnya mengandung etanol atau 2-propanol (alkohol)."],["Penghapus cat kuku","Dapat mengandung propanon (keton) atau etil etanoat (ester)."],["Cuka","Larutan asam etanoat (asam karboksilat)."],["Aroma buah","Banyak berasal dari ester."]]);
+const K=[["CH3CH2CH2OH","Alkohol"],["CH3CH2OCH2CH3","Eter"],["CH3CH2CHO","Aldehida"],["CH3COCH2CH3","Keton"],["HCOOH","Asam karboksilat"],["HCOOCH2CH3","Ester"],["CH3CH2Br","Haloalkana"],["(CH3)2CHOH","Alkohol"],["CH3CH2COOCH3","Ester"],["(CH3)3CCHO","Aldehida"]];let i=0,b0=0,j=0,done=false;
+const acak=()=>{const lama=K[K.length-1];for(let n=K.length-1;n>0;n--){const r=Math.floor(Math.random()*(n+1));[K[n],K[r]]=[K[r],K[n]]}if(K[0]==lama)K.push(K.shift())};acak();
+const sh=()=>{done=false;$("kartu").textContent=K[i][0];$("kfb").textContent=`Kartu ${i+1} dari ${K.length}.`;[...$("gol").children].forEach(b=>b.classList.remove("ok","no"))};
+["Alkohol","Eter","Aldehida","Keton","Asam karboksilat","Ester","Haloalkana"].forEach(g=>{const b=el("button",g);b.onclick=()=>{const ok=g==K[i][1];if(!done){done=true;j++;if(ok)b0++}b.classList.add(ok?"ok":"no");$("kfb").textContent=(ok?"Benar.":"Belum tepat, coba lagi.")+` Benar pada percobaan pertama: ${b0} dari ${j}.`};$("gol").append(b)});
+$("lanjut").onclick=()=>{i=(i+1)%K.length;if(!i){b0=0;j=0;acak()}sh()};sh();
+latihan("a33",[["Beri nama senyawa ini.","CH3-CH-CH2-CH3\n    |\n    OH",["2-butanol","3-butanol","1-butanol"],"Nomor dari ujung terdekat gugus -OH."],["Beri nama senyawa ini.","CH3-CH2-CO-CH2-CH3",["3-pentanon","pentanal","2-pentanon"],"Gugus karbonil pada atom C nomor 3."]])}},
+
+{id:"m34",judul:"3.4 Isomer fungsi, identifikasi, dan keamanan",
+tujuan:"membandingkan isomer, sifat, reaksi identifikasi, dan kegunaan turunan alkana serta keamanannya.",
+pemantik:"mengapa minuman oplosan yang tercampur metanol dapat menyebabkan kebutaan dan kematian?",
+paham:box("Pasangan isomer fungsi",tbl(["Pasangan","Rumus umum","Contoh"],[["Alkohol dan eter","CnH2n+2O","etanol dan metoksimetana"],["Aldehida dan keton","CnH2nO","propanal dan propanon"],["Asam karboksilat dan ester","CnH2nO2","asam propanoat dan metil etanoat"]])+`<p class="mute">Alkohol punya ikatan hidrogen sehingga titik didihnya lebih tinggi daripada eter isomernya.</p><h3 style="margin-top:16px">Struktur tiap pasangan</h3><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Alkohol dan eter</b><br>Rumus molekul sama: <b>C2H6O</b></p><p style="margin:0">etanol</p><pre>CH3-CH2-OH</pre><p style="margin:0">metoksimetana</p><pre>CH3-O-CH3</pre></div><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Aldehida dan keton</b><br>Rumus molekul sama: <b>C3H6O</b></p><p style="margin:0">propanal</p><pre>CH3-CH2-CHO</pre><p style="margin:0">propanon</p><pre>CH3-CO-CH3</pre></div><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Asam karboksilat dan ester</b><br>Rumus molekul sama: <b>C3H6O2</b></p><p style="margin:0">asam propanoat</p><pre>CH3-CH2-COOH</pre><p style="margin:0">metil etanoat</p><pre>CH3-COO-CH3</pre></div>`)
++box("Sifat fisika dan kimia",`<p>Urutan titik didih untuk massa molekul sebanding: <b>asam karboksilat &gt; alkohol &gt; keton ≈ aldehida &gt; eter</b>.</p><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Alkohol (R-OH)</b></p><p><b>Sifat fisika:</b> Berikatan hidrogen sehingga titik didih tinggi. Suku rendah larut sempurna dalam air; kelarutan turun saat rantai makin panjang.</p><p style="margin:0"><b>Sifat kimia:</b></p><ul style="margin:4px 0 0"><li>Dengan Na: 2C2H5OH + 2Na → 2C2H5ONa + H2</li><li>Dehidrasi (H2SO4 pekat, sekitar 170 °C): C2H5OH → C2H4 + H2O</li><li>Dapat dioksidasi (primer dan sekunder) dan diesterkan</li></ul></div><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Eter (R-O-R')</b></p><p><b>Sifat fisika:</b> Tanpa ikatan hidrogen antarmolekul: titik didih rendah, mudah menguap, sedikit larut dalam air, sangat mudah terbakar.</p><p style="margin:0"><b>Sifat kimia:</b></p><ul style="margin:4px 0 0"><li>Relatif kurang reaktif, tidak bereaksi dengan Na</li><li>Dengan HI: CH3OCH3 + HI → CH3OH + CH3I</li><li>Dengan PCl5: CH3OCH3 + PCl5 → 2CH3Cl + POCl3</li></ul></div><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Aldehida (R-CHO)</b></p><p><b>Sifat fisika:</b> Polar, titik didih di antara eter dan alkohol sebanding. Suku rendah larut dalam air.</p><p style="margin:0"><b>Sifat kimia:</b></p><ul style="margin:4px 0 0"><li>Mudah dioksidasi menjadi asam karboksilat</li><li>Reduksi: CH3CHO + H2 → CH3CH2OH (alkohol primer)</li></ul></div><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Keton (R-CO-R')</b></p><p><b>Sifat fisika:</b> Polar, titik didih mirip aldehida (umumnya sedikit lebih tinggi). Propanon larut sempurna dalam air.</p><p style="margin:0"><b>Sifat kimia:</b></p><ul style="margin:4px 0 0"><li>Sukar dioksidasi</li><li>Reduksi: CH3COCH3 + H2 → CH3CH(OH)CH3 (alkohol sekunder)</li></ul></div><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Asam karboksilat (R-COOH)</b></p><p><b>Sifat fisika:</b> Ikatan hidrogen kuat (membentuk pasangan molekul), titik didih paling tinggi. Suku rendah larut dan berbau tajam.</p><p style="margin:0"><b>Sifat kimia:</b></p><ul style="margin:4px 0 0"><li>Asam lemah; netralisasi: CH3COOH + NaOH → CH3COONa + H2O</li><li>Esterifikasi: CH3COOH + C2H5OH ⇌ CH3COOC2H5 + H2O</li></ul></div><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Ester (R-COO-R')</b></p><p><b>Sifat fisika:</b> Titik didih lebih rendah daripada asam isomernya. Suku rendah beraroma buah; umumnya sukar larut dalam air.</p><p style="margin:0"><b>Sifat kimia:</b></p><ul style="margin:4px 0 0"><li>Hidrolisis asam: CH3COOC2H5 + H2O ⇌ CH3COOH + C2H5OH</li><li>Penyabunan: CH3COOC2H5 + NaOH → CH3COONa + C2H5OH</li></ul></div><div style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><p><b>Haloalkana (R-X)</b></p><p><b>Sifat fisika:</b> Polar, sukar larut dalam air, larut dalam pelarut organik. Untuk rantai sama, titik didih: R-Cl < R-Br < R-I.</p><p style="margin:0"><b>Sifat kimia:</b></p><ul style="margin:4px 0 0"><li>Substitusi (NaOH dalam air): C2H5Br + NaOH → C2H5OH + NaBr</li><li>Eliminasi (KOH dalam alkohol, dipanaskan): C2H5Br + KOH → C2H4 + KBr + H2O</li></ul></div>`)+box("Uji pembeda",`<h3 style="margin-top:0px;font-size:16px">1. Alkohol dan eter (CnH2n+2O)</h3>`+tbl(["Uji","Hasil"],[["Logam Na", "alkohol menghasilkan gas H2; eter tidak bereaksi"], ["PCl5", "alkohol menghasilkan gas HCl; eter bereaksi tanpa menghasilkan HCl"]])+`<h3 style="margin-top:18px;font-size:16px">2. Aldehida dan keton (CnH2nO)</h3>`+tbl(["Uji","Hasil"],[["Tollens", "aldehida membentuk cermin perak; keton tidak"], ["Fehling", "aldehida alifatik memberi endapan merah bata; keton tidak"], ["Benedict", "aldehida alifatik memberi endapan merah bata; keton sederhana tidak"], ["K₂Cr₂O₇ dan asam", "aldehida mengubah jingga menjadi hijau; keton tidak"]])+`<h3 style="margin-top:18px;font-size:16px">3. Asam karboksilat dan ester (CnH2nO2)</h3>`+tbl(["Uji","Hasil"],[["Lakmus biru", "asam memerahkan; ester netral"], ["NaHCO3", "asam menghasilkan gelembung CO2; ester tidak"], ["NaOH, dipanaskan", "ester terhidrolisis menjadi garam karboksilat dan alkohol (penyabunan); asam langsung dinetralkan"]])+`<h3 style="margin-top:18px;font-size:16px">4. Alkohol primer, sekunder, dan tersier</h3>`+tbl(["Uji","Hasil"],[["Oksidasi", "primer menjadi aldehida lalu asam; sekunder menjadi keton; tersier sukar dioksidasi"], ["K₂Cr₂O₇ dan asam", "primer dan sekunder mengubah jingga menjadi hijau; tersier tidak"], ["Lucas (ZnCl2 dan HCl pekat)", "untuk alkohol rantai pendek: tersier langsung keruh, sekunder keruh setelah beberapa menit, primer tetap jernih pada suhu ruang"]])+`<h3 style="margin-top:18px;font-size:16px">5. Uji khusus lainnya</h3>`+tbl(["Uji","Hasil"],[["Iodoform (I₂ dan NaOH)", "endapan kuning dari metil keton, etanal, etanol, dan 2-alkanol"], ["AgNO3, setelah dipanaskan dengan NaOH lalu diasamkan dengan HNO3", "haloalkana memberi endapan: AgCl putih, AgBr krem, AgI kuning"]]))+box("Kegunaan dan bahaya",tbl(["Senyawa","Kegunaan","Bahaya"],[["Metanol","pelarut, bahan bakar industri","beracun; jangan pernah diminum"],["Etanol","antiseptik, pelarut","mudah terbakar"],["Dietil eter","pelarut","sangat mudah terbakar"],["Formaldehida","industri resin, pengawet spesimen","karsinogen; dilarang untuk makanan"],["Propanon","pelarut","mudah terbakar, iritasi"],["Kloroform","pelarut","berbahaya bila terhirup"]]))
++box("Kasus metanol oplosan",`<p>Di dalam tubuh, metanol diubah menjadi formaldehida lalu asam format yang merusak saraf mata dan mengganggu keasaman darah. Gejala bisa baru muncul beberapa jam kemudian. Jika ada orang yang diduga menelannya, <b>segera bawa ke IGD</b>, jangan menunggu dan jangan mengobati sendiri.</p>`),
+aplikasi:box("Simulasi esterifikasi",`<p>Asam karboksilat + alkohol ⇌ ester + air (katalis asam sulfat, dipanaskan).</p><div id="ester"></div>`)+box("Sebelum praktikum",`<ul><li>Pakai kacamata pelindung dan sarung tangan.</li><li>Asam sulfat pekat korosif; hanya digunakan dengan pengawasan guru.</li><li>Panaskan dengan penangas air, jauhkan alkohol dari api terbuka.</li><li>Cium aroma dengan mengibaskan uap, jangan langsung dari tabung.</li></ul>`)+box("Tantangan: senyawa misterius",`<div id="a34"></div>`),
+refl:["Sikap aman apa yang akan kamu terapkan saat memakai bahan kimia di rumah?","Uji mana yang paling sulit kamu ingat? Buat kalimat bantuanmu sendiri."],
+q:[[["Isomer fungsi dari etanol adalah …","",["metoksimetana","etanal","asam etanoat","metanol"],"Keduanya C2H6O."],["Pereaksi yang menghasilkan cermin perak dengan aldehida adalah …","",["Tollens","iodin","biuret","air brom saja"],"Ion perak direduksi menjadi logam perak."],["Zat beracun yang berbahaya dalam minuman oplosan adalah …","",["metanol","air","gliserol","glukosa"],"Metanol diubah menjadi asam format."]],
+[["Propanal dan propanon dibedakan dengan pereaksi …","",["Fehling","lakmus merah","air","NaCl"],"Hanya propanal memberi endapan merah bata."],["Oksidasi 2-propanol menghasilkan …","",["propanon","propanal","asam propanoat","propena"],"Alkohol sekunder menjadi keton."],["Asam etanoat + etanol menghasilkan …","",["etil etanoat dan air","metil etanoat dan air","etoksietana","etanal"],"Reaksi esterifikasi."]],
+[["Senyawa C3H8O tidak bereaksi dengan Na. Senyawa itu adalah …","",["metoksietana","1-propanol","2-propanol","propanal"],"Eter tidak melepaskan H2."],["Senyawa C3H8O bereaksi dengan Na; hasil oksidasinya tidak mereduksi Tollens. Senyawa itu …","",["2-propanol","1-propanol","metoksietana","propanon"],"Hasil oksidasinya propanon, sebuah keton."],["Sebuah toko menjual cairan tanpa label yang disebut alkohol murah untuk campuran minuman. Tindakan paling aman adalah …","",["jangan dikonsumsi dan laporkan kepada pihak berwenang","cicipi sedikit untuk memastikan","bakar untuk mengenali lalu minum","encerkan dengan air agar aman"],"Metanol tidak bisa dikenali dengan aman dan pengenceran tidak menghilangkan racun."]]],
+init(){pilihan("ester",[["Etanoat + etanol","CH3COOH + C2H5OH ⇌ CH3COOC2H5 + H2O<br><b>Etil etanoat</b>, beraroma seperti perekat atau buah."],["Butanoat + etanol","C3H7COOH + C2H5OH ⇌ C3H7COOC2H5 + H2O<br><b>Etil butanoat</b>, aroma nanas."],["Etanoat + 1-oktanol","CH3COOH + C8H17OH ⇌ CH3COOC8H17 + H2O<br><b>Oktil etanoat</b>, aroma jeruk."],["Etanoat + 3-metil-1-butanol","CH3COOH + C5H11OH ⇌ CH3COOC5H11 + H2O<br><b>3-metilbutil etanoat</b>, aroma pisang."]]);
+latihan("a34",[["X (C3H6O): Tollens positif. Siapakah X?","",["propanal","propanon","1-propanol"],"Hanya aldehida yang positif."],["Y (C3H6O2): memerahkan lakmus biru. Siapakah Y?","",["asam propanoat","metil etanoat","etil metanoat"],"Sifat asam dimiliki asam karboksilat."],["Z (C4H10O): bereaksi dengan Na dan sukar dioksidasi. Siapakah Z?","",["2-metil-2-propanol","1-butanol","etoksietana"],"Alkohol tersier sukar dioksidasi."]])}},
+
+{id:"m35",judul:"3.5 Polimer dan limbah plastik",
+tujuan:"menjelaskan struktur, pembentukan, penggolongan, dan kegunaan polimer serta solusi limbah plastik.",
+pemantik:"botol air, pipa, dan kantong kresek sama-sama plastik. Mengapa sifatnya berbeda?",
+paham:box("Monomer menjadi polimer",`<p>Polimer adalah molekul besar dari banyak unit kecil (monomer).</p><ul><li><b>Adisi:</b> ikatan rangkap terbuka, tidak ada molekul yang dilepas. Contoh: polietena, PVC, polistirena.</li><li><b>Kondensasi:</b> dua gugus bereaksi dan melepas molekul kecil seperti air. Contoh: nilon, PET, protein, selulosa.</li></ul><h3 style="margin-top:16px">Contoh polimerisasi adisi</h3><p style="margin:10px 0 0"><b>Polietena</b></p><pre>n CH2=CH2
+  etena
+→ -[CH2-CH2]n-</pre><p class="mute" style="margin:0">Kantong plastik, botol.</p><p style="margin:10px 0 0"><b>PVC</b></p><pre>n CH2=CHCl
+  kloroetena
+→ -[CH2-CHCl]n-</pre><p class="mute" style="margin:0">Pipa dan isolasi kabel.</p><p style="margin:10px 0 0"><b>Polistirena</b></p><pre>n CH2=CH-C6H5
+  stirena
+→ -[CH2-CH(C6H5)]n-</pre><p class="mute" style="margin:0">Styrofoam dan sendok plastik.</p><h3 style="margin-top:16px">Contoh polimerisasi kondensasi</h3><p style="margin:10px 0 0"><b>Nilon 6,6</b></p><pre>n H2N-(CH2)6-NH2
++ n HOOC-(CH2)4-COOH
+→ -[NH-(CH2)6-NH-CO-(CH2)4-CO]n-
++ 2n H2O</pre><p class="mute" style="margin:0">Serat kain dan tali.</p><p style="margin:10px 0 0"><b>PET</b></p><pre>n HOOC-C6H4-COOH
++ n HO-CH2CH2-OH
+→ -[CO-C6H4-COO-CH2CH2-O]n-
++ 2n H2O</pre><p class="mute" style="margin:0">Botol minuman.</p><p style="margin:10px 0 0"><b>Protein (ikatan peptida)</b></p><pre>H2N-CH2-COOH
++ H2N-CH2-COOH
+→ H2N-CH2-CO-NH-CH2-COOH
++ H2O</pre><p class="mute" style="margin:0">Dua glisin membentuk dipeptida. Penggabungan terus-menerus menghasilkan protein.</p><p style="margin:10px 0 0"><b>Selulosa</b></p><pre>n C6H12O6
+  β-glukosa
+→ (C6H10O5)ₙ
++ (n−1) H2O</pre><p class="mute" style="margin:0">Penyusun dinding sel tumbuhan.</p>`)
++box("Penggolongan",tbl(["Dasar","Jenis dan contoh"],[["Asal","alami (karet, selulosa, protein); sintetis (PVC, nilon)"],["Sifat terhadap panas","termoplastik dapat dilunakkan ulang (PP, PET); termoset tidak (bakelit)"],["Monomer","homopolimer (polietena); kopolimer (nilon 6,6)"]])+`<p class="mute">Karet alam tersusun dari isoprena. Vulkanisasi dengan belerang membuatnya lebih kuat dan elastis.</p>`)
++box("Kode plastik",`<div id="kode"></div>`),
+aplikasi:box("Sortir plastik",`<div id="a35"></div>`)+box("Proyek mandiri",`<p>Kumpulkan lima kemasan plastik di rumah. Catat kodenya, lalu rancang satu cara mengurangi, memakai ulang, atau mendaur ulang. Jangan membakar plastik karena asapnya berbahaya.</p><textarea id="t35p" rows="4" aria-label="Catatan proyek" placeholder="Benda, kode, dan rencanaku"></textarea>`),
+refl:["Kebiasaan memakai plastik mana yang akan kamu ubah minggu ini?","Apa kendala daur ulang di lingkunganmu?"],
+q:[[["Monomer polietena adalah …","",["etena","etana","etuna","etanol"],"Polimerisasi adisi etena."],["Contoh polimer alami adalah …","",["selulosa","PVC","polistirena","nilon"],"Selulosa dibuat tumbuhan."],["Kepanjangan 3R adalah …","",["reduce, reuse, recycle","read, run, rest","reduce, remove, refill","reuse, return, react"],"Kurangi, pakai ulang, daur ulang."]],
+[["Polimer yang terbentuk melalui kondensasi adalah …","",["nilon","polietena","PVC","polipropena"],"Pembentukannya melepas molekul kecil."],["Monomer PVC adalah …","",["kloroetena","kloroetana","propena","stirena"],"CH2=CHCl."],["Plastik yang melunak saat dipanaskan dan bisa dibentuk ulang disebut …","",["termoplastik","termoset","elastomer alami","resin keras"],"Rantainya tidak terikat silang kuat."]],
+[["Unit ulang -[CH2-CH(CH3)]n- berasal dari monomer …","",["propena","etena","1-butena","propana"],"Buka ikatan rangkap propena."],["Bakelit tahan panas dan tidak bisa dilelehkan ulang karena …","",["rantainya terikat silang","rantainya sangat pendek","tidak mengandung karbon","berikatan ion"],"Jaringan tiga dimensi membuatnya kaku."],["Data: sampah sekolah 60% botol PET, 30% sachet berlapis, 10% lainnya. Langkah berdampak terbesar adalah …","",["program isi ulang air dan pengumpulan botol PET","membakar semua sampah","fokus pada 10% lainnya","mengganti semua dengan sachet"],"Sasar penyumbang terbesar, mulai dari pengurangan."]]],
+init(){pilihan("kode",[["1 PET","Botol air minum. Sebaiknya tidak dipakai ulang berkali-kali."],["2 HDPE","Botol sampo, jeriken."],["3 PVC","Pipa, kabel. Sulit didaur ulang."],["4 LDPE","Kantong kresek, plastik pembungkus."],["5 PP","Wadah makanan, tutup botol."],["6 PS","Styrofoam, sendok plastik."],["7 Lain","Campuran atau jenis lain, misalnya polikarbonat."]]);
+latihan("a35",[["Pipa air termasuk kode …","",["3 PVC","1 PET","6 PS"],"PVC kaku dan tahan lama."],["Wadah styrofoam termasuk kode …","",["6 PS","2 HDPE","5 PP"],"Styrofoam adalah polistirena mengembang."],["Jeriken putih susu biasanya berkode …","",["2 HDPE","4 LDPE","1 PET"],"HDPE kuat dan agak kaku."]])}},
+
+{id:"m36",judul:"3.6 Karbohidrat, protein, dan lipid",
+tujuan:"menjelaskan struktur, sifat, dan fungsi makromolekul pangan serta menguji kandungannya.",
+pemantik:"sepiring nasi dengan ikan haruan dan sayur. Makromolekul apa saja yang kamu makan?",
+paham:`<div class="box"><h3>Karbohidrat</h3><p>Senyawa C, H, dan O yang berupa polihidroksi aldehida atau keton, atau menghasilkannya bila dihidrolisis.</p>`+tbl(["Golongan","Contoh","Catatan"],[["Monosakarida","glukosa, fruktosa, galaktosa","unit terkecil, gula pereduksi"],["Disakarida","sukrosa, maltosa, laktosa","sukrosa bukan gula pereduksi"],["Polisakarida","amilum, glikogen, selulosa","banyak unit glukosa"]])+`
+<p style="margin-top:14px"><b>Struktur</b></p><pre>Glukosa (aldoheksosa), C6H12O6
+CHO-(CHOH)4-CH2OH
+
+Fruktosa (ketoheksosa), C6H12O6
+CH2OH-CO-(CHOH)3-CH2OH</pre>
+<ul><li>Dalam air, monosakarida umumnya membentuk cincin.</li><li>Disakarida (C12H22O11) tersambung lewat <b>ikatan glikosida</b>: maltosa (glukosa + glukosa), laktosa (galaktosa + glukosa), sukrosa (glukosa + fruktosa).</li><li>Polisakarida (C6H10O5)ₙ: amilum terdiri atas amilosa (lurus) dan amilopektin (bercabang); glikogen sangat bercabang; selulosa lurus dengan ikatan β.</li></ul>
+<p><b>Sifat</b></p><ul><li>Monosakarida dan disakarida manis serta larut dalam air.</li><li>Gula pereduksi bereaksi positif dengan Benedict dan Fehling.</li><li>Polisakarida tidak manis dan sukar larut. Amilum menjadi biru kehitaman dengan iodin.</li></ul>
+<p><b>Fungsi</b></p><ul><li>Glukosa: sumber energi utama sel.</li><li>Amilum: cadangan energi tumbuhan; glikogen: cadangan energi hewan.</li><li>Selulosa: penyusun dinding sel dan serat makanan.</li></ul></div>`
++box("Protein",`<p><b>Struktur</b></p><p>Protein adalah polimer asam amino yang dihubungkan <b>ikatan peptida</b> (-CO-NH-). Setiap asam amino punya gugus amino, gugus karboksil, dan gugus samping R.</p><pre>H2N-CH(R)-COOH
+
+glisin : R = H
+alanin : R = CH3</pre>
+<ul><li><b>Primer:</b> urutan asam amino.</li><li><b>Sekunder:</b> heliks α atau lembaran β, dijaga ikatan hidrogen.</li><li><b>Tersier:</b> lipatan tiga dimensi satu rantai.</li><li><b>Kuartener:</b> gabungan beberapa rantai, misalnya hemoglobin.</li></ul>
+<p><b>Sifat</b></p><ul><li>Asam amino bersifat amfoter (dapat bereaksi dengan asam dan basa).</li><li>Panas, asam, atau logam berat menyebabkan <b>denaturasi</b>, misalnya putih telur menggumpal.</li><li>Uji biuret berwarna ungu; uji xantoproteat berwarna kuning bila ada cincin benzena.</li></ul>
+<p><b>Fungsi</b></p><ul><li>Pembangun jaringan: kolagen dan keratin.</li><li>Enzim: amilase. Pengangkut: hemoglobin.</li><li>Antibodi, hormon (insulin), dan gerak otot (aktin, miosin).</li></ul>`)
++box("Lipid",`<p><b>Struktur</b></p><p>Lemak dan minyak adalah <b>trigliserida</b>, yaitu ester dari gliserol dan 3 asam lemak.</p><pre>CH2-O-CO-R1
+|
+CH-O-CO-R2
+|
+CH2-O-CO-R3</pre>
+<ul><li><b>Jenuh</b> (tanpa C=C): asam stearat C17H35COOH.</li><li><b>Tak jenuh</b> (punya C=C): asam oleat C17H33COOH.</li><li>Lipid lain: fosfolipid dan steroid (kolesterol).</li></ul>
+<p><b>Sifat</b></p><ul><li>Tidak larut dalam air, larut dalam pelarut nonpolar.</li><li>Lemak jenuh umumnya padat; minyak tak jenuh umumnya cair pada suhu ruang.</li><li>Hidrolisis menghasilkan gliserol dan asam lemak; dengan NaOH menghasilkan sabun (penyabunan).</li><li>Hidrogenasi mengubah minyak menjadi lebih padat; oksidasi menyebabkan tengik.</li></ul>
+<p><b>Fungsi</b></p><ul><li>Cadangan energi dan isolator panas.</li><li>Pelindung organ dan pelarut vitamin A, D, E, K.</li><li>Fosfolipid menyusun membran sel; kolesterol menjadi bahan hormon steroid.</li></ul><p class="mute">Hidrolisis juga memecah polisakarida menjadi monosakarida dan protein menjadi asam amino.</p>`),
+aplikasi:box("Laboratorium virtual",`<p>Pilih bahan dan pereaksi. Hasil pada bahan asli bisa berbeda menurut komposisinya.</p><label>Bahan <select id="bhn"></select></label> <label>Uji <select id="uji"></select></label><p class="tag" id="hasiluji" aria-live="polite"></p>`)+box("Tantangan: baca hasil uji",`<div id="a36"></div>`),
+refl:["Bandingkan menu kemarin dengan kebutuhan gizi seimbang. Apa yang bisa ditambah?","Bahan pangan lokal apa yang ingin kamu uji, dan apa kontrolnya?"],
+q:[[["Unit penyusun protein adalah …","",["asam amino","glukosa","asam lemak","nukleotida saja"],"Dihubungkan ikatan peptida."],["Pereaksi untuk menguji amilum adalah …","",["iodin (lugol)","biuret","Tollens","lakmus"],"Amilum memberi warna biru kehitaman."],["Uji biuret positif ditandai warna …","",["ungu","biru kehitaman","merah bata","tak berwarna"],"Ikatan peptida membentuk kompleks ungu."]],
+[["Gula yang bukan gula pereduksi adalah …","",["sukrosa","glukosa","maltosa","laktosa"],"Gugus pereduksinya terpakai dalam ikatan glikosida."],["Minyak cair pada suhu ruang umumnya banyak mengandung …","",["asam lemak tak jenuh","asam amino","selulosa","asam lemak jenuh rantai panjang"],"Ikatan rangkap membuat rantai sulit tersusun rapat."],["Larutan bahan makanan dipanaskan dengan Benedict menjadi merah bata. Artinya …","",["mengandung gula pereduksi","mengandung lemak","tidak mengandung karbohidrat","mengandung protein saja"],"Cu(II) direduksi menjadi Cu2O."]],
+[["Setelah dihidrolisis dengan asam lalu dinetralkan, larutan sukrosa memberi uji Benedict positif karena …","",["terbentuk glukosa dan fruktosa","terbentuk asam amino","sukrosa mengalami denaturasi","terbentuk gliserol"],"Hidrolisis melepas monosakarida pereduksi."],["Kontrol positif yang tepat untuk uji protein adalah …","",["larutan putih telur","air suling","minyak goreng","larutan gula"],"Kontrol positif pasti mengandung zat yang dicari."],["Enzim yang direbus kehilangan fungsinya terutama karena …","",["bentuk tiga dimensinya rusak","semua atom karbonnya hilang","berubah menjadi lemak","ikatan intinya pecah"],"Denaturasi mengubah bentuk protein."]]],
+init(){const U=["Iodin (amilum)","Benedict, dipanaskan (gula pereduksi)","Biuret (protein)","Noda kertas (lemak)"],Y=["Biru kehitaman","Endapan hijau sampai merah bata","Ungu","Noda transparan yang tidak hilang saat kering"],N=["Warna iodin tetap kuning cokelat","Tetap biru","Tetap biru","Tidak ada noda tetap"];
+const B=[["Nasi",[1,0,0,0]],["Putih telur",[0,0,1,0]],["Susu penuh",[0,1,1,1]],["Pisang matang",[0,1,0,0]],["Minyak goreng",[0,0,0,1]],["Ikan haruan",[0,0,1,0]]];
+B.forEach((x,i)=>$("bhn").add(new Option(x[0],i)));U.forEach((x,i)=>$("uji").add(new Option(x,i)));
+const f=()=>{const b=B[$("bhn").value],u=+$("uji").value,p=b[1][u];$("hasiluji").innerHTML=`<b>${p?"Positif":"Negatif atau sangat lemah"}.</b> ${p?Y[u]:N[u]}.`};$("bhn").onchange=$("uji").onchange=f;f();
+latihan("a36",[["Bahan P: iodin negatif, biuret ungu. P paling mungkin …","",["putih telur","nasi","minyak goreng"],"Positif protein tanpa amilum."],["Bahan Q: hanya meninggalkan noda transparan. Q paling mungkin …","",["minyak goreng","pisang","putih telur"],"Noda transparan tetap menandakan lemak."]])}}
+];
+
+const esc=s=>s.replace(/CnH2n\+2/g,"CₙH₂ₙ₊₂").replace(/CnH2n/g,"CₙH₂ₙ").replace(/\]n-/g,"]ₙ-").replace(/NOx/g,"NOₓ").replace(/(?<=[CHONS\)\]]|Br|Cl|Cu|Ag)\d+/g,d=>[...d].map(c=>"₀₁₂₃₄₅₆₇₈₉"[c]).join(""));
+const sub=o=>typeof o=="string"?esc(o):Array.isArray(o)?o.map(sub):o;
+
+function kuisModul(wadah,groups){const h=$(wadah);h.innerHTML="";const total=groups.reduce((a,g)=>a+g[1].length,0),sk=groups.map(()=>0);let d=0;const out=el("p","Belum ada soal dijawab.","tag");
+groups.forEach(([lv,list],i)=>{const bx=el("div",`<h3>${lv}</h3>`,"box");list.forEach(s=>soal(bx,sub(s),ok=>{d++;if(ok)sk[i]++;out.textContent=`Dijawab ${d}/${total}. Benar pada percobaan pertama: `+groups.map((g,j)=>`${g[0]} ${sk[j]}/${g[1].length}`).join(", ")+"."}));h.append(bx)});
+const u=el("button","Ulangi soal");u.onclick=()=>kuisModul(wadah,groups);h.append(out,u)}
+function simpan(id){const t=$(id);try{t.value=localStorage.getItem(id)||""}catch(e){}t.oninput=()=>{try{localStorage.setItem(id,t.value)}catch(e){}}}
+const lv=q=>q.map((l,i)=>[["Tingkat Cukup","Tingkat Baik","Tingkat Amat Baik"][i],l]);
+function seksi(id,html){const s=el("section",html);s.id=id;s.hidden=true;document.querySelector(".wrap").append(s)}
+
+M.forEach(m=>{seksi(m.id,esc(`<h2>${m.judul}</h2><div class="tag"><b>Tujuan:</b> ${m.tujuan}<br><b>Pemantik:</b> ${m.pemantik}</div><h2>Memahami</h2>${m.paham}<h2>Mengaplikasi</h2>${m.aplikasi}<h2>Merefleksi</h2><div class="box"><p class="mute">Catatan pribadi, tidak dikirim ke siapa pun.</p>${m.refl.map((r,i)=>`<p>${r}</p><textarea id="${m.id}r${i}" rows="3" aria-label="Refleksi ${i+1}"></textarea>`).join("")}</div><h2>Cek pemahaman</h2>`)+`<div id="${m.id}q"></div>`);
+});
+/* aktifkan setelah semua bagian ada */
+const asli={pilihan,latihan};
+pilihan=(id,items)=>asli.pilihan(id,sub(items));latihan=(id,list)=>asli.latihan(id,sub(list));
+M.forEach(m=>{m.init();m.refl.forEach((r,i)=>simpan(m.id+"r"+i));kuisModul(m.id+"q",lv(m.q))});
+simpan("t35p");
+$("kartu").textContent=esc($("kartu").textContent);$("lanjut").addEventListener("click",()=>$("kartu").textContent=esc($("kartu").textContent));
+
+seksi("penutup",`<h2>Latihan penutup TP 3</h2><p>Dua belas soal campuran dari 3.1 sampai 3.6. Kerjakan tanpa membuka catatan, lalu lihat bagian mana yang perlu diulang.</p><div id="pq"></div><div class="box"><h3>Refleksi akhir</h3><p>Apa yang sudah kamu kuasai, dan modul mana yang akan kamu ulangi?</p><textarea id="t_akhir" rows="4" aria-label="Refleksi akhir"></textarea></div>`);
+simpan("t_akhir");
+const pick=(m,l,i)=>M[m].q[l][i];
+kuisModul("pq",[["3.1",[Q[1][1][1],Q[2][1][1]]],["3.2",[pick(0,1,2),pick(0,2,0)]],["3.3",[pick(1,1,1),pick(1,2,1)]],["3.4",[pick(2,1,1),pick(2,2,1)]],["3.5",[pick(3,1,0),pick(3,2,0)]],["3.6",[pick(4,1,0),pick(4,2,0)]]]);
+function menara(){const h=$("distil"),btn=[...h.querySelectorAll("button")];
+const F=[["Gas","< 40 °C","#9fd6e8"],["Bensin","40–180 °C","#f2e27a"],["Kerosin","180–250 °C","#f3c062"],["Solar","250–350 °C","#e2934a"],["Pelumas","> 350 °C","#b4683a"],["Aspal","residu","#4a4440"]];
+const v=S("svg",{viewBox:"0 0 360 390",width:360,role:"img","aria-label":"Menara distilasi bertingkat dengan enam fraksi, dari gas di puncak sampai aspal di dasar"});
+const add=(t,a,x,p=v)=>{const e=S(t,a);if(x)e.textContent=x;p.append(e);return e};
+const line=d=>add("path",{d,fill:"none",style:"stroke:var(--mute);stroke-width:3"});
+add("text",{x:8,y:292},"Minyak");add("text",{x:8,y:310},"mentah");line("M30 318 V350 H48");
+add("rect",{x:48,y:330,width:44,height:40,rx:4,style:"fill:none;stroke:var(--mute);stroke-width:2"});
+add("path",{d:"M70 338 q14 14 0 26 q-14 -12 0 -26z",fill:"#e8622c"});add("text",{x:48,y:386},"Pemanas");
+line("M92 350 H104 V300 H120");
+const g=F.map(([n,t,c],i)=>{const y=30+i*55,k=add("g",{style:"cursor:pointer"});
+add("rect",{x:120,y,width:80,height:55,fill:c},"",k);
+add("path",{d:`M120 ${y+55} H200`,style:"stroke:#222;stroke-width:1.5;stroke-dasharray:6 4"},"",k);
+add("path",{d:`M200 ${y+28} H232 m-7 -5 l7 5 l-7 5`,fill:"none",style:"stroke:var(--mute);stroke-width:2.5"},"",k);
+add("text",{x:240,y:y+25},n,k);add("text",{x:240,y:y+43,style:"font-weight:500;font-size:12px"},t,k);
+k.onclick=()=>btn[i].click();return k});
+const sorot=add("rect",{x:118,y:30,width:84,height:55,fill:"none","pointer-events":"none",style:"stroke:var(--acc);stroke-width:5"});
+add("path",{d:"M120 30 Q160 2 200 30",style:"fill:none;stroke:var(--mute);stroke-width:3"});
+add("path",{d:"M120 30 V360 H200 V30",style:"fill:none;stroke:var(--mute);stroke-width:3"});
+add("text",{x:8,y:40},"Suhu rendah");add("text",{x:8,y:250},"Suhu tinggi");
+line("M50 232 V60 m-6 10 l6 -10 l6 10");
+btn.forEach((b,i)=>b.addEventListener("click",()=>sorot.setAttribute("y",30+i*55)));
+h.prepend(v)}
+show(location.hash.slice(1));
+</script>
+
+</body>
+</html>
